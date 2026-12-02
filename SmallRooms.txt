@@ -1,0 +1,96 @@
+OnChair
+You are sitting in front of a checkerboard in the red chair.  
+On a fine Winter’s evening, your grandfather, Santa F. Gellmann was
+playing checkers with you in the house’s central living room. 
+Your grandfather, notably, lacked the full white beard but did 
+harbor the same jolly spirit of the man you may be thinking  
+of. His spirit, however, was directed to other kinds of gifts 
+in the world…or rather, secrets. 
+...
+All of a sudden, your grandfather’s coat jacket buzzed. He picked up and a 
+muffled voice on the other side spoke for quite some time. 
+Santa F. Gellmann answered, “The computers have cracked bank encryptions?” 
+A muffled yes answered. 
+Silence followed, and he promptly left the room. 
+...
+As the door slammed shut. Before you could continue to ponder your 
+next move on the board, the mirror EAST of your chair in the living room 
+began to glow. 
+(Type HELP for a list of commands)
+-----
+EAST: MirrorSpot
+
+MirrorSpot
+You are in front of a mirror.
+There is a mirror in front of you. Should you touch it? 
+-----
+TOUCH: Hallway
+WEST: OnChair
+
+Hallway
+You are standing in a familiar hallway with three connecting rooms and a microphone behind you. 
+You've stepped through the mirror. You are now standing
+in a very familiar hallway that is inside your 
+grandfather's home. However, there is something amiss...it 
+doesn't feel quite orderly. The mirror is behind you. There seems 
+to be a microphone pointed towards you...
+
+Letters glow across the mirror: zvplg. "SAY the word to go home."
+
+There are three, also very familiar, rooms connected to the hallway.
+The rooms bear unfamiliar names and appear above the doorframes in the 
+following order  
+
+-----
+EAST: ChartRoom
+NORTH: ChalkboardRoom
+WEST: TapeRoom
+
+
+ChartRoom
+This room contains a desk. 
+There is a painting perched on the desk. It is an autumn scene of Stanford Law
+School's courtyard. Do you admire the painting? 
+-----
+WEST: Hallway
+
+ChalkboardRoom
+This room is your grandfather's study. A cat is sleeping on the desk.
+This room is your grandfather's study. You see an orange tabby sleeping on
+the desk. You recognize Pumpkin immediately! You read the nametag--"Cheshire Cat"? 
+Do you pet Cheshire Cat? 
+-----
+South: Hallway
+
+TapeRoom
+This room contains two tapes on a desk and sneakers.
+This room contains two tapes on a desk. There is also writing on the wall--"BEWARE OF TRICKS". Creepy.
+The room also contains a rack of colorful sneakers. You recognize your grandfather's favorite 
+Matcha Green Nike pair. Do you put them on? 
+-----
+EAST: Hallway
+
+MissingSneakers 
+You keep ending up in the same place. 
+-----
+FORCED: Hallway
+
+ThroughMirror
+You're back in the living room. 
+You've made it back to your grandfather's living room! Your grandfather, 
+WEST of you, is waiting for you to sit down. 
+-----
+WEST: EndingOnChair
+TOUCH: Hallway
+
+EndingOnChair
+You are on your red chair in front of a checkerboard and Gellmann.  
+You are on your red chair in front of a checkerboard and Gellmann. You
+ask your grandfather what happened, to which he responds, "The banks? Oh, 
+they fixed it. It turns out that the master password was the name of somebody's dog.
+At least it's a more secure setup than the Louvre's surveillance system, which
+was 'Louvre' if you were wondering." 
+
+The End.
+-----
+FORCED: EXIT

@@ -1,0 +1,51 @@
+CHART
+an ominous chart titled tabula recta  
+This chart is a 26 by 26 grid of letters in which the alphabet is written out 26 times in 
+different rows with each alphabet shifting cyclically to the left compared to the previous 
+alphabet, corresponding to the 26 possible Caesar ciphers. 
+
+At different points in the encryption process, the cipher uses a different alphabet from
+one of the rows. This is also known as a Vigenère square/table or tabula recta. 
+
+Once taken and in a player's inventory, certain scrambled names will magically 
+unscramble. 
+-----
+ChartRoom
+
+CHALKBOARD
+a chalkboard with writing on it and a drawing of a jaguar
+The chalkboard reads, "keyword: p; key: p q u a r; encrypted: f k u r b. 
+To decode the encrypted message, calcuate the key and substract the difference between
+the shift of letters to find the decrypted message. For example, the decrypted 
+message for this case would be q u a r k. The key for the looking glass is..." 
+The rest of the writing is illegible as it seems to have been hurriedly wiped away. 
+-----
+ChalkboardRoom
+
+TAPE1
+a tape containing a strip of letters (TAPE1)
+The tape reads, "w a h a y"
+There is a card attatched that reads, "Start in state 1 and on the first letter, w. 
+
+In rate 1, reading a letter other a: writing it as a capital letter, move one letter 
+right, and switch to state 2
+
+In state 2, reading a: erase it and write __, move one letter right, and switch to 
+state 1
+
+In either state, reading an empty space: halt
+-----
+TapeRoom
+
+TAPE2
+another tape containing a strip of letters (TAPE2)
+The tape reads, "k e y w o r d" 
+There is a card attatched that says, "Start in state 1 and on the first letter, k. 
+
+In state 1, reading any letter: move one cell right and switch to state 2 
+
+In state 2, reading any letter: move one cell left and switch to state 1 
+
+In either state, reading an empty space: halt 
+-----
+TapeRoom
